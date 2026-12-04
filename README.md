@@ -1,8 +1,11 @@
 # Nazeer
 
+> [!IMPORTANT]
+> **Nazeer is a showcase model with shortcomings and does not come with any data except the 40 fictional cases for demo purposes and is frankly useless without a dataset, refer to [data.md](docs/data.md) for help with building your own dataset.**
+
 Nazeer is a case-law search engine for English-language judgments, with support for multiple jurisdictions. This is a public rebuild of a project I co-developed in one of my internships as a showcase for my github. That code is private. This is built from scratch with AI assistance, using none of the original code or data but using the same ideas and technologies I implemented in my internship with one change of increasing the scope from only Pakistani case law to create an appropriate difference and satisfy a pent up itch.
 
-The bundled demo cases are fictional. Nothing here is legal advice.
+Nothing here is legal advice.
 
 ![The search page answering a question from the fictional demo cases](docs/screenshot.png)
 
@@ -23,7 +26,7 @@ docker compose --profile app up -d --build --wait                  # app and dat
 docker compose --profile app exec app nazeer ingest corpus/cases.jsonl   # 40 fictional cases
 ```
 
-Open http://127.0.0.1:8000 to search, or http://127.0.0.1:8000/docs for the API. To work on the code instead, see [Running it](docs/running.md).
+This gives you the fictional demo only; [load real judgments](docs/data.md) for anything more. Open http://127.0.0.1:8000 to search, or http://127.0.0.1:8000/docs for the API. To work on the code instead, see [Running it](docs/running.md).
 
 ## How it works
 

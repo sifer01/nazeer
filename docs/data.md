@@ -34,6 +34,20 @@ python scripts/build_pk_corpus.py path/to/folder-of-pdfs supreme-court.parquet
 nazeer ingest data/pk/cases.jsonl
 ```
 
+## Your own judgments
+
+Write one JSON object per line, with every field filled in:
+
+```json
+{"id": "CA 1 of 2020", "title": "A v. B", "court": "High Court", "decided_on": "2020-03-15", "jurisdiction": "pk", "source": "where it came from", "licence": "what allows you to use it", "text": "The full judgment."}
+```
+
+```bash
+nazeer ingest my-cases.jsonl
+```
+
+`jurisdiction` is `us`, `in`, `pk` or `demo`. Another country needs a profile in `src/nazeer/domain/jurisdictions.py` first. The `id` must be unique. Nothing is screened out of your own file.
+
 ## Sensitive cases
 
 The build scripts leave out family, juvenile and sexual offence cases, and other topics where naming people does most harm. This is a keyword screen, so it is approximate.
