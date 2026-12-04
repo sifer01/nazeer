@@ -1,0 +1,76 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "nazeer.name" . }}
+  labels: {{- include "nazeer.labels" . | nindent 4 }}
+spec:
+  replicas: {{ .Values.replicas }}
+  selector:
+    matchLabels: {app: {{ include "nazeer.name" . }}}
+  template:
+    metadata:
+      labels:
+        app: {{ include "nazeer.name" . }}
+        {{- include "nazeer.labels" . | nindent 8 }}
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {{- include "nazeer.podSecurity" . | nindent 8 }}
+      initContainers:
+        - name: migrate # safe with several replicas: migrations hold a database lock
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          command: [nazeer, migrate]
+          env: {{- include "nazeer.env" . | nindent 12 }}
+          securityContext: {{- include "nazeer.containerSecurity" . | nindent 12 }}
+          volumeMounts: [{name: tmp, mountPath: /tmp}]
+      containers:
+        - name: app
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          ports: [{name: http, containerPort: 8000}]
+          env: {{- include "nazeer.env" . | nindent 12 }}
+          securityContext: {{- include "nazeer.containerSecurity" . | nindent 12 }}
+          resources: {{- toYaml .Values.resources | nindent 12 }}
+          startupProbe: {httpGet: {path: /health, port: http}, periodSeconds: 2, failureThreshold: 60}
+          livenessProbe: {httpGet: {path: /health, port: http}, periodSeconds: 10}
+          readinessProbe: {httpGet: {path: /ready, port: http}, periodSeconds: 5}
+          volumeMounts: [{name: tmp, mountPath: /tmp}]
+      volumes:
+        - {name: tmp, emptyDir: {}}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "nazeer.name" . }}
+  labels: {{- include "nazeer.labels" . | nindent 4 }}
+spec:
+  selector: {app: {{ include "nazeer.name" . }}}
+  ports: [{name: http, port: 8000, targetPort: http}]
+{{- if .Values.seedDemo }}
+---
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: {{ include "nazeer.name" . }}-seed-{{ .Release.Revision }}
+  labels: {{- include "nazeer.labels" . | nindent 4 }}
+spec:
+  backoffLimit: 6
+  ttlSecondsAfterFinished: 3600
+  template:
+    metadata:
+      labels: {job: {{ include "nazeer.name" . }}-seed}
+    spec:
+      restartPolicy: OnFailure
+      automountServiceAccountToken: false
+      securityContext: {{- include "nazeer.podSecurity" . | nindent 8 }}
+      containers:
+        - name: seed # unchanged cases are skipped, so running again is harmless
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          command: [sh, -c, "nazeer migrate && nazeer ingest corpus/cases.jsonl"]
+          env: {{- include "nazeer.env" . | nindent 12 }}
+          securityContext: {{- include "nazeer.containerSecurity" . | nindent 12 }}
+          volumeMounts: [{name: tmp, mountPath: /tmp}]
+      volumes:
+        - {name: tmp, emptyDir: {}}
+{{- end }}

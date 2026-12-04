@@ -1,0 +1,56 @@
+# `docker compose up -d --wait` starts only the database. Add `--profile app` for the application in a container, and
+# `--profile observe` for Prometheus and Jaeger. Everything listens on this computer only.
+# The password is for local development and protects nothing.
+x-app: &app
+  build: .
+  image: nazeer:local
+  profiles: [app]
+  environment: &env
+    NAZEER_DATABASE_URL: postgresql://nazeer:local-dev-only@db:5432/nazeer
+    OTEL_EXPORTER_OTLP_ENDPOINT: ${NAZEER_OTLP_ENDPOINT:-} # http://jaeger:4318 with --profile observe
+    NAZEER_LLM_URL: ${NAZEER_LLM_URL:-} # for Ollama on this computer: http://host.docker.internal:11434/v1/
+    NAZEER_LLM_MODEL: ${NAZEER_LLM_MODEL:-}
+
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: nazeer
+      POSTGRES_PASSWORD: local-dev-only
+      POSTGRES_DB: nazeer
+    ports: ["127.0.0.1:54329:5432"]
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nazeer"]
+      interval: 3s
+      retries: 20
+
+  migrate:
+    <<: *app
+    command: ["nazeer", "migrate"]
+    depends_on:
+      db: {condition: service_healthy}
+
+  app:
+    <<: *app
+    ports: ["127.0.0.1:8000:8000"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    profiles: [observe]
+    ports: ["127.0.0.1:9090:9090"]
+    volumes: ["./deploy/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+
+  jaeger:
+    image: jaegertracing/jaeger:2.9.0
+    profiles: [observe]
+    ports: ["127.0.0.1:16686:16686"]
+
+volumes:
+  db:

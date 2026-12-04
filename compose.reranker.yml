@@ -1,0 +1,7 @@
+# Adds the trained reranker from data/reranker to the app container:
+#   docker compose -f compose.yml -f compose.reranker.yml --profile app up -d --build --wait
+services:
+  app:
+    environment:
+      NAZEER_RERANKER_DIR: /models/reranker
+    volumes: ["./data/reranker:/models/reranker:ro"]

@@ -1,0 +1,28 @@
+image:
+  repository: nazeer
+  tag: local
+  pullPolicy: IfNotPresent
+
+replicas: 2
+seedDemo: true # load the 40 fictional cases after installing
+
+resources:
+  requests: {cpu: 250m, memory: 768Mi}
+  limits: {memory: 2Gi}
+
+postgres:
+  enabled: true # false: point databaseUrlSecret at your own PostgreSQL with pgvector
+  image: pgvector/pgvector:pg17
+  storage: 5Gi
+  password: "" # required when enabled; letters and digits only
+
+databaseUrlSecret: "" # a Secret with key "url", used when postgres.enabled is false
+
+llm:
+  url: "" # an OpenAI-compatible endpoint ending in /v1/; empty means quote mode
+  model: ""
+
+observability:
+  enabled: false # Prometheus and Jaeger inside the cluster, for local use
+  prometheusImage: prom/prometheus:v3.5.0
+  jaegerImage: jaegertracing/jaeger:2.9.0

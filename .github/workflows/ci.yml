@@ -1,0 +1,69 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_USER: nazeer
+          POSTGRES_PASSWORD: ci-only
+          POSTGRES_DB: nazeer_test
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U nazeer" --health-interval 3s --health-retries 20
+    env:
+      NAZEER_TEST_DATABASE_URL: postgresql://nazeer:ci-only@127.0.0.1:5432/nazeer_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e .[dev,browser]
+      - run: playwright install --with-deps chromium
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest --cov=nazeer --cov-branch --cov-report=term
+
+  image:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: docker compose --profile app up -d --build --wait app
+      - run: docker compose --profile app exec -T app nazeer ingest corpus/cases.jsonl
+      - run: python scripts/smoke.py http://127.0.0.1:8000
+      - if: failure()
+        run: docker compose --profile app logs --tail 100
+
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/setup-helm@v4
+      - uses: hashicorp/setup-terraform@v3
+      - run: helm lint deploy/helm/nazeer --set postgres.password=ci-only
+      - run: helm template nazeer deploy/helm/nazeer --set postgres.password=ci-only --set observability.enabled=true
+      - run: terraform -chdir=deploy/terraform fmt -check
+      - run: terraform -chdir=deploy/terraform init -backend=false -input=false
+      - run: terraform -chdir=deploy/terraform validate
+
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # scan the whole history
+      # The checkout belongs to another user inside the container, which Git refuses to read without this.
+      - run: >
+          docker run --rm -v "$PWD:/repo"
+          -e GIT_CONFIG_COUNT=1 -e GIT_CONFIG_KEY_0=safe.directory -e GIT_CONFIG_VALUE_0=/repo
+          ghcr.io/gitleaks/gitleaks:v8.30.1 git --no-banner /repo

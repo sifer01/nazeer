@@ -1,0 +1,48 @@
+{"query": "the government paid me farmland rates that ignore my fruit trees", "relevant": ["SYN 2015 101"], "jurisdiction": "demo"}
+{"query": "authority skipped our chance to object by calling it urgent", "relevant": ["SYN 2016 102"], "jurisdiction": "demo"}
+{"query": "they took part of my field, can I be paid because the leftover piece is worth less", "relevant": ["SYN 2017 103"], "jurisdiction": "demo"}
+{"query": "deadline to challenge an award when the letter was sent to someone who had died", "relevant": ["SYN 2018 104"], "jurisdiction": "demo"}
+{"query": "who pays for moving our stock after the rail project took the building", "relevant": ["SYN 2019 105"], "jurisdiction": "demo"}
+{"query": "fined for submitting tax papers late after our office burned down", "relevant": ["SYN 2015 106"], "jurisdiction": "demo"}
+{"query": "I left the partnership years ago and now they want its taxes from me", "relevant": ["SYN 2016 107"], "jurisdiction": "demo"}
+{"query": "sold my shares long ago, can they freeze my bank account for what the company owes", "relevant": ["SYN 2017 108"], "jurisdiction": "demo"}
+{"query": "money in my account that I say a relative lent me", "relevant": ["SYN 2018 109"], "jurisdiction": "demo"}
+{"query": "vendor got blacklisted after we bought from them and our tax credit was denied", "relevant": ["SYN 2019 110"], "jurisdiction": "demo"}
+{"query": "refrigeration broke and the produce spoiled", "relevant": ["SYN 2015 111"], "jurisdiction": "demo"}
+{"query": "penalty per day for finishing a building late, no actual loss shown", "relevant": ["SYN 2016 112"], "jurisdiction": "demo"}
+{"query": "can I return the car when I knew its real age and kept driving it", "relevant": ["SYN 2017 113"], "jurisdiction": "demo"}
+{"query": "seller's children won't transfer the home because it is worth more now", "relevant": ["SYN 2018 114"], "jurisdiction": "demo"}
+{"query": "harbour shutdown, is the shipping deal over", "relevant": ["SYN 2020 115"], "jurisdiction": "demo"}
+{"query": "fired for corruption but never allowed to question the accusers", "relevant": ["SYN 2015 116"], "jurisdiction": "demo"}
+{"query": "employer kept renewing three month contracts to avoid making me permanent", "relevant": ["SYN 2016 117"], "jurisdiction": "demo"}
+{"query": "I quit and took my settlement, now I say they made me do it", "relevant": ["SYN 2017 118"], "jurisdiction": "demo"}
+{"query": "company says it lost money so staff get no yearly reward", "relevant": ["SYN 2018 119"], "jurisdiction": "demo"}
+{"query": "hurt at work and lost use of my hand", "relevant": ["SYN 2021 120"], "jurisdiction": "demo"}
+{"query": "only evidence is what another arrested person said", "relevant": ["SYN 2015 121"], "jurisdiction": "demo"}
+{"query": "afraid of arrest over a complaint filed because of a property quarrel", "relevant": ["SYN 2016 122"], "jurisdiction": "demo"}
+{"query": "caught at the scene with a gun and victims recognised him", "relevant": ["SYN 2018 123"], "jurisdiction": "demo"}
+{"query": "years in jail and the trial has barely started", "relevant": ["SYN 2019 124"], "jurisdiction": "demo"}
+{"query": "serving a short term for a bounced cheque while waiting for the appeal", "relevant": ["SYN 2020 125"], "jurisdiction": "demo"}
+{"query": "mum has a job, can she still keep the kids", "relevant": ["SYN 2015 126"], "jurisdiction": "demo"}
+{"query": "dad hides what he earns so support for his daughter is tiny", "relevant": ["SYN 2016 127"], "jurisdiction": "demo"}
+{"query": "husband went overseas and sends nothing, I want the marriage ended", "relevant": ["SYN 2017 128"], "jurisdiction": "demo"}
+{"query": "brothers say father gave them all the land and left me nothing", "relevant": ["SYN 2019 129"], "jurisdiction": "demo"}
+{"query": "getting back my jewellery after divorce", "relevant": ["SYN 2021 130"], "jurisdiction": "demo"}
+{"query": "landlord would not take the rent so I stopped paying", "relevant": ["SYN 2016 131"], "jurisdiction": "demo"}
+{"query": "owner wants the shop back for his own child's business", "relevant": ["SYN 2017 132"], "jurisdiction": "demo"}
+{"query": "renter let someone else run a business in half the store", "relevant": ["SYN 2018 133"], "jurisdiction": "demo"}
+{"query": "landlord raised rent far beyond what we agreed", "relevant": ["SYN 2019 134"], "jurisdiction": "demo"}
+{"query": "council locked my stall although they took next year's payment", "relevant": ["SYN 2021 135"], "jurisdiction": "demo"}
+{"query": "relatives issued themselves stock to shrink my stake", "relevant": ["SYN 2018 136"], "jurisdiction": "demo"}
+{"query": "firm cannot repay the bank but says new work will save it", "relevant": ["SYN 2018 137"], "jurisdiction": "demo"}
+{"query": "board members secretly sold property cheaply to their own families", "relevant": ["SYN 2019 138"], "jurisdiction": "demo"}
+{"query": "business removed from the register because letters went to the wrong place", "relevant": ["SYN 2020 139"], "jurisdiction": "demo"}
+{"query": "merger would leave suppliers owed money by an empty shell", "relevant": ["SYN 2022 140"], "jurisdiction": "demo"}
+{"query": "how much compensation is due when land is taken for a public project", "relevant": ["SYN 2015 101", "SYN 2017 103", "SYN 2019 105"], "jurisdiction": "demo"}
+{"query": "individuals chased for tax owed by a business", "relevant": ["SYN 2016 107", "SYN 2017 108"], "jurisdiction": "demo"}
+{"query": "was the end of employment fair", "relevant": ["SYN 2015 116", "SYN 2017 118"], "jurisdiction": "demo"}
+{"query": "when will a court release an accused before trial", "relevant": ["SYN 2015 121", "SYN 2016 122", "SYN 2019 124"], "jurisdiction": "demo"}
+{"query": "disputes about raising children after separation", "relevant": ["SYN 2015 126", "SYN 2016 127"], "jurisdiction": "demo"}
+{"query": "tenant breaches that justify eviction", "relevant": ["SYN 2016 131", "SYN 2018 133"], "jurisdiction": "demo"}
+{"query": "misuse of control by directors", "relevant": ["SYN 2018 136", "SYN 2019 138"], "jurisdiction": "demo"}
+{"query": "remedies for breach of a commercial contract", "relevant": ["SYN 2015 111", "SYN 2016 112", "SYN 2020 115"], "jurisdiction": "demo"}

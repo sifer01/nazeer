@@ -1,0 +1,8 @@
+# Send only what the image needs. In particular, never data/, .env files or .git.
+*
+!pyproject.toml
+!README.md
+!src/**
+!corpus/cases.jsonl
+**/__pycache__
+**/*.egg-info

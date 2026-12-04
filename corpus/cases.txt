@@ -1,0 +1,483 @@
+# FICTIONAL SAMPLE CASES. Every person, company, place, court and citation is invented.
+# Format: "@id | area | party | versus | date | outcome", then "key: value" lines.
+# scripts/build_corpus.py turns this file into corpus/cases.jsonl.
+
+@900001 | Land acquisition | Meer Talvani | Zelkot Highways Board | 2015-03-11 | Appeal allowed
+facts: The Board acquired eleven acres of orchard on the Zelkot ring road and fixed compensation at the rate for barren land. The owner produced sale deeds and an agricultural survey showing that the trees were mature and bearing fruit.
+lower: The Referee Court upheld the award, holding that the revenue record classed the land as barren.
+issue: Whether government compensation for compulsorily acquired land may rest on a stale revenue entry when evidence shows a higher market value.
+reason: The entry was nineteen years old and no site inspection had been made. Market value means the price a willing buyer would pay for the land as it stood, including its trees and road frontage.
+order: Compensation was enhanced to the orchard rate with statutory solatium and interest.
+lesson: An owner challenging inadequate land acquisition compensation should lead sale deeds, survey evidence and proof of actual use.
+statutes: Land Acquisition Act 1894 s.18; Land Acquisition Act 1894 s.23
+tags: inadequate acquisition compensation; market value of orchard; stale revenue entry; solatium and interest; willing buyer test
+q1: What evidence displaced the recorded classification of the acquired land? | Recent sale deeds and an agricultural survey showing a mature orchard.
+q2: How was market value measured? | By the price a willing buyer would pay for the land in its actual condition and use.
+
+@900002 | Land acquisition | Sarveen Estates | Norvabad Development Authority | 2016-09-20 | Petition allowed
+facts: The Authority notified two commercial plots for a park under the urgency power, although the park scheme had been pending for six years. Owners were never invited to file objections.
+lower: The Commissioner rejected a representation on the ground that urgency was a matter for the Authority alone.
+issue: Whether the urgency power can be used to bypass the hearing of objections to an acquisition.
+reason: Six years of inaction contradicted the claim of urgency. The right to object is a substantive safeguard and can be displaced only by recorded reasons showing a real emergency.
+order: The acquisition was reversed and the plots returned to the owners, leaving the Authority free to begin afresh.
+lesson: Long administrative delay is strong evidence against an invocation of urgency powers in land acquisition.
+statutes: Land Acquisition Act 1894 s.4; Land Acquisition Act 1894 s.5A; Land Acquisition Act 1894 s.17
+tags: urgency power misuse; objections hearing denied; acquisition reversed; commercial plots park scheme; administrative delay
+q1: Why did the claim of urgency fail? | The scheme had been pending for six years and no reasons for urgency were recorded.
+q2: What relief did the owners receive? | The acquisition was set aside and the plots were returned.
+
+@900003 | Land acquisition | Daro Henvari | Tarvand Canal Department | 2017-01-17 | Appeal dismissed
+facts: The appellant held a narrow strip left over after a canal acquisition and sought payment for the severed remainder. The strip kept its road access and continued to be farmed.
+lower: The Referee Court refused severance damages for want of proof of loss.
+issue: Whether severance compensation is payable without proof that the retained land lost value.
+reason: Severance is compensable only where the remaining land is injuriously affected. The appellant called no valuer and admitted that farm income had not fallen.
+order: The refusal of severance damages was maintained.
+lesson: A claim for severance requires before-and-after valuation evidence of the retained land.
+statutes: Land Acquisition Act 1894 s.23
+tags: severance damages; retained strip of land; injurious affection proof; canal acquisition; valuation evidence missing
+q1: What must be proved to recover severance damages? | That the retained land fell in value or use because of the acquisition.
+q2: Why did the claim fail on the facts? | There was no valuer, road access remained and income had not dropped.
+
+@900004 | Land acquisition | Heirs of Banur Keshti | Collector of Mehrun District | 2018-05-08 | Reference remanded
+facts: A reference seeking higher compensation was filed seven months after the award. The heirs said that no notice had reached them because it was addressed to their deceased father.
+lower: The Referee Court dismissed the reference as time barred without recording evidence.
+issue: Whether limitation to seek a reference runs against heirs who were never served with notice of the award.
+reason: Time runs from actual or constructive knowledge of the essential contents of the award. Notice to a dead person is no notice, and knowledge was a disputed fact needing evidence.
+order: The matter was remanded for evidence on the date of knowledge.
+lesson: Limitation should not be decided summarily when service of an award on heirs is disputed.
+statutes: Land Acquisition Act 1894 s.12; Land Acquisition Act 1894 s.18
+tags: reference limitation; notice to deceased owner; heirs knowledge of award; summary dismissal; remand for evidence
+q1: When does time begin for heirs who were not served? | When they learn, or should have learned, the essential contents of the award.
+q2: Why was the matter remanded? | The date of knowledge was disputed and no evidence had been recorded.
+
+@900005 | Land acquisition | Qorvan Grain Cooperative | Zelkot Railway Project | 2019-11-26 | Appeal partly allowed
+facts: A warehouse was acquired for a railway siding. The cooperative claimed the value of the building, the cost of moving its stock and eight months of lost trade.
+lower: The Referee Court allowed the building value only.
+issue: Whether relocation cost and business loss form part of compensation for an acquired warehouse.
+reason: Reasonable relocation expense flows directly from compulsory removal. Lost trade was claimed on estimates without audited accounts and was too speculative.
+order: Relocation cost was added, and the claim for lost trade was refused.
+lesson: Relocation costs should be vouched item by item, while business loss needs audited accounts.
+statutes: Land Acquisition Act 1894 s.23
+tags: relocation expense; business loss proof; warehouse acquisition; speculative trade loss; compulsory removal
+q1: Which additional head of compensation succeeded? | The reasonable cost of moving the cooperative's stock.
+q2: Why was lost trade refused? | It rested on estimates and not on audited accounts.
+
+@900006 | Tax | Pelvari Textiles | Commissioner of Revenue, Norvabad | 2015-06-02 | Appeal allowed
+facts: The company filed its income tax return forty days late after a fire destroyed its accounts office. The officer imposed the maximum late filing penalty without addressing the fire report.
+lower: The first appellate authority upheld the penalty as automatic.
+issue: Whether a penalty for late filing of an income tax return is automatic where reasonable cause is shown.
+reason: A penalty provision requires a hearing and a finding on the cause offered. The fire report was unrebutted and the return was filed soon after records were rebuilt.
+order: The late filing penalty was cancelled.
+lesson: Taxpayers should document the reasonable cause and the date on which the obstacle ended.
+statutes: Income Tax Ordinance 2001 s.114; Income Tax Ordinance 2001 s.182
+tags: income tax late filing penalty; reasonable cause; fire destroyed records; mandatory hearing; penalty not automatic
+q1: What made the delay excusable? | An unrebutted fire report and prompt filing once records were rebuilt.
+q2: What did the officer omit? | Any finding on the cause offered by the taxpayer.
+
+@900007 | Tax | Orsin Dalvek | Commissioner of Revenue, Zelkot | 2016-02-23 | Appeal partly allowed
+facts: A partner retired from a trading firm and published notice of retirement. Four years later the department demanded all unpaid firm tax, including tax for years after the retirement.
+lower: The tribunal held every person who had ever been a partner liable for the whole sum.
+issue: Whether an old partner remains responsible for remaining taxes of the firm after retirement.
+reason: Liability follows the years in which the person was a partner. Retirement does not erase earlier dues, but it prevents liability for income earned afterwards.
+order: The demand was confirmed for the partnership years and cancelled for later years.
+lesson: A retiring partner should give public notice and settle the tax position up to the retirement date.
+statutes: Income Tax Ordinance 2001 s.139; Partnership Act 1932 s.32
+tags: retired partner tax liability; remaining firm taxes; notice of retirement; period of partnership; apportioned demand
+q1: For which years was the former partner liable? | Only the years in which membership of the firm continued.
+q2: What was the effect of the retirement notice? | It ended liability for tax on later income.
+
+@900008 | Tax | Nadri Colvash | Commissioner of Revenue, Tarvand | 2017-08-15 | Petition allowed
+facts: The department tried to recover a dissolved company's unpaid tax from a minority shareholder who had sold all shares two years before the assessment. The shareholder had never been a director.
+lower: The recovery officer attached the shareholder's bank account.
+issue: Whether a former company shareholder who was not a director can be pursued for the company's remaining taxes.
+reason: A company is distinct from its members. Recovery from individuals needs a clear statutory basis, and the provision relied on reached only those who controlled the company.
+order: The attachment was lifted.
+lesson: Recovery from a shareholder requires proof of control during the relevant tax year.
+statutes: Income Tax Ordinance 2001 s.139; Companies Act 2017 s.2
+tags: former shareholder tax recovery; corporate personality; bank account attachment; non-director liability; control requirement
+q1: Why could the shareholder not be pursued? | There was no proof of control and shares had been sold before assessment.
+q2: What was attached? | The former shareholder's personal bank account.
+
+@900009 | Tax | Temur Vashlani | Commissioner of Revenue, Mehrun | 2018-10-09 | Appeal dismissed
+facts: Bank deposits of nine million rupees did not match the declared income of a transport contractor. The taxpayer claimed a family loan but named no lender and produced no transfer record.
+lower: The tribunal treated the deposits as income from undisclosed sources.
+issue: Whether unexplained bank credits may be added as hidden income when the claimed loan is unsupported.
+reason: The taxpayer alone knew the source and had to explain it. A bare statement about an unnamed relative could not shift the burden back to the department.
+order: The addition for hidden income was upheld.
+lesson: A loan explanation needs the lender's identity, capacity and a traceable transfer.
+statutes: Income Tax Ordinance 2001 s.111; Income Tax Ordinance 2001 s.122
+tags: hidden income allegation; unexplained bank deposits; unsupported family loan; burden of explanation; undisclosed sources
+q1: What must support a claimed loan? | The identity and means of the lender and a traceable transfer.
+q2: Who had to explain the deposits? | The taxpayer, who had special knowledge of their source.
+
+@900010 | Tax | Ildan Paper Mills | Collector of Sales Tax, Norvabad | 2019-04-30 | Appeal allowed
+facts: Input tax was disallowed because a supplier was later suspended. The mill had paid through bank channels while the supplier was active and held valid invoices and gate passes.
+lower: The tribunal held that later suspension made all earlier invoices fake.
+issue: Whether a buyer loses sales tax input adjustment because the supplier was suspended after the supply.
+reason: The status of a supplier is judged at the time of the transaction. A suspension does not operate backwards against a buyer who met the payment and documentation rules.
+order: The input tax adjustment was restored.
+lesson: Buyers should preserve proof of supplier status, banking payments and physical movement of goods.
+statutes: Sales Tax Act 1990 s.7; Sales Tax Act 1990 s.8; Sales Tax Act 1990 s.73
+tags: input tax adjustment; suspended supplier invoices; banking channel payment; retrospective suspension; genuine supply proof
+q1: At what time is supplier status tested? | When the supply was made.
+q2: What showed that the supply was genuine? | Bank payments, invoices and gate passes.
+
+@900011 | Contract | Varlan Cold Storage | Meshti Fruit Traders | 2015-12-01 | Appeal dismissed
+facts: A storage operator agreed to keep apples at two degrees for ninety days. The cooling plant failed for a week, the operator did not warn the trader and most of the stock rotted.
+lower: The trial court awarded the invoice price and the operator appealed.
+issue: What damages follow from breach of contract when perishable goods are lost in storage.
+reason: The operator knew that the goods were perishable and that temperature was essential. Loss of the goods was the natural result of the breach, but resale profit was not proved.
+order: Damages for breach of contract were maintained at invoice price.
+lesson: Traders should state the purpose and temperature terms in writing and prove resale contracts if they claim profit.
+statutes: Contract Act 1872 s.73; Contract Act 1872 s.151
+tags: breach of contract damages; perishable goods loss; cold storage failure; duty to warn; unproved resale profit
+q1: What damages were awarded? | The invoice price of the fruit that was lost.
+q2: Why was loss of profit not added? | There was no proof of a resale contract.
+
+@900012 | Contract | Hesk Builders | Tarvand School Trust | 2016-04-19 | Appeal dismissed
+facts: A contractor completed a school block seven months late. The Trust deducted a fixed daily sum under the contract although it proved no actual financial loss.
+lower: The trial court allowed a reduced deduction as reasonable compensation.
+issue: Whether a liquidated damages clause allows recovery of the full sum without proof of loss.
+reason: The stated amount is a ceiling. The court awards reasonable compensation up to it, and the inconvenience of temporary classrooms justified a smaller figure.
+order: The reduced deduction for delay was affirmed.
+lesson: A party relying on liquidated damages should still lead evidence of inconvenience or expense.
+statutes: Contract Act 1872 s.74
+tags: liquidated damages ceiling; construction delay; reasonable compensation; school building contract; proof of inconvenience
+q1: How did the court treat the agreed sum? | As the upper limit of reasonable compensation.
+q2: What supported the reduced award? | The use of temporary classrooms during the delay.
+
+@900013 | Contract | Rovik Motors | Zarina Qoltash | 2017-06-27 | Appeal allowed
+facts: The buyer sought to cancel a vehicle purchase for misrepresentation about its model year. She had received the registration book with the true year before paying and drove the car for two years.
+lower: The trial court ordered a refund.
+issue: Whether a buyer may rescind for misrepresentation after learning the truth and using the goods.
+reason: A contract is voidable only if consent was caused by the statement. Payment and prolonged use with knowledge of the truth amounted to affirmation.
+order: The refund decree was set aside.
+lesson: Rescission must be claimed promptly once the misrepresentation is discovered.
+statutes: Contract Act 1872 s.18; Contract Act 1872 s.19
+tags: misrepresentation vehicle sale; delayed rescission; affirmation by use; knowledge of model year; refund refused
+q1: Why was the right to rescind lost? | The buyer affirmed the sale by paying and using the car with full knowledge.
+q2: What document showed the true year? | The registration book delivered before payment.
+
+@900014 | Contract | Lomar Dezvin | Heirs of Asfor Jelvani | 2018-12-18 | Appeal allowed
+facts: The purchaser paid most of the price under a written agreement to buy a house and took possession. The seller's heirs refused to execute the deed and argued that prices had doubled.
+lower: The appellate court replaced specific performance with a refund because of the price rise.
+issue: Whether a rise in price alone defeats specific performance of an agreement to sell a house.
+reason: The relief is discretionary but the purchaser was ready with the balance throughout. An increase in value caused by the seller's own delay is not hardship.
+order: Specific performance was decreed on deposit of the balance.
+lesson: A purchaser should keep the balance available and deposit it in court early.
+statutes: Specific Relief Act 1877 s.12; Specific Relief Act 1877 s.22
+tags: specific performance house sale; price escalation defence; readiness to pay balance; possession under agreement; heirs of seller
+q1: Why did escalation in price not help the heirs? | The delay was caused by the seller's side.
+q2: What proved readiness? | Continuous availability and deposit of the balance price.
+
+@900015 | Contract | Kavir Shipping Agents | Dolvar Rice Exporters | 2020-02-11 | Appeal allowed
+facts: A port closure stopped loading for twelve days. The exporter treated the charter as ended by frustration and hired another vessel, though the contract contained an extension clause for closures.
+lower: The trial court held the charter frustrated.
+issue: Whether a temporary port closure frustrates a contract that already provides for delay.
+reason: Frustration needs an unforeseen event that destroys the basis of the bargain. The parties had foreseen closures and allocated the delay through an extension.
+order: The exporter was held in breach and damages were remitted for assessment.
+lesson: Parties should read delay clauses before treating a contract as frustrated.
+statutes: Contract Act 1872 s.56; Contract Act 1872 s.73
+tags: frustration of contract; temporary port closure; extension clause; wrongful termination of charter; foreseen event
+q1: Why was the charter not frustrated? | The contract itself foresaw closures and provided for extension.
+q2: What happened on damages? | Assessment was sent back to the trial court.
+
+@900016 | Employment | Rustan Belqori | Norvabad Water Utility | 2015-09-15 | Appeal allowed
+facts: A meter reader was dismissed on an allegation of taking bribes. The inquiry officer recorded complainants' statements in private and gave no chance to cross-examine them.
+lower: The service tribunal upheld the dismissal as a managerial decision.
+issue: Whether dismissal after an inquiry without cross-examination is lawful.
+reason: A major penalty on disputed facts needs a regular inquiry in which the employee can test the evidence. Secret statements offend natural justice.
+order: The employee was reinstated, with a fresh inquiry permitted.
+lesson: Employers should hold a regular inquiry with cross-examination before imposing a major penalty.
+statutes: Industrial and Commercial Employment (Standing Orders) Ordinance 1968 S.O.15
+tags: dismissal without cross-examination; regular inquiry requirement; natural justice employee; bribery allegation; reinstatement with fresh inquiry
+q1: What was the main defect in the inquiry? | The employee could not cross-examine the complainants.
+q2: Could the employer proceed again? | Yes, through a fresh and regular inquiry.
+
+@900017 | Employment | Pashin Olvari | Tarvand Cement Works | 2016-11-08 | Petition allowed
+facts: A fitter worked for eleven years on successive eighty-nine day contracts with one-day breaks. The employer denied permanent status and gratuity.
+lower: The labour court held that each contract stood alone.
+issue: Whether artificial breaks defeat the claim of a long-serving worker to be treated as permanent.
+reason: The work was of a permanent nature and the one-day gaps had no business purpose. Form cannot defeat a protective statute.
+order: The worker was declared permanent with gratuity from the first engagement.
+lesson: Evidence of continuous work and uniform short breaks helps prove a device to avoid permanency.
+statutes: Industrial and Commercial Employment (Standing Orders) Ordinance 1968 S.O.1; Industrial and Commercial Employment (Standing Orders) Ordinance 1968 S.O.12
+tags: successive short contracts; artificial service breaks; permanent worker status; gratuity entitlement; work of permanent nature
+q1: Why were the one-day breaks ignored? | They had no business purpose and were a device to avoid permanency.
+q2: From when was gratuity payable? | From the first engagement.
+
+@900018 | Employment | Selma Drazvi | Mehrun Garments | 2017-03-28 | Appeal dismissed
+facts: A supervisor resigned by email after a dispute and left the same day. Three months later she claimed that she had been forced to resign, though she had asked for and accepted final dues.
+lower: The labour court found the resignation voluntary.
+issue: Whether a resignation followed by acceptance of dues can later be described as forced.
+reason: Coercion must be pleaded with detail and protested at once. The request for final settlement and the long silence were inconsistent with compulsion.
+order: The finding of voluntary resignation was maintained.
+lesson: An employee who alleges forced resignation should protest promptly and avoid unconditional settlement.
+statutes: Industrial Relations Act 2012 s.33
+tags: forced resignation claim; acceptance of final dues; delay in protest; resignation by email; coercion not proved
+q1: Which conduct contradicted coercion? | Asking for and accepting final settlement without protest.
+q2: How long did the supervisor wait? | Three months.
+
+@900019 | Employment | Workers Union of Ildan Mills | Ildan Paper Mills | 2018-07-24 | Petition partly allowed
+facts: The mill withheld an annual bonus, citing losses, while paying a bonus to managers. The union relied on profit shown in the audited accounts.
+lower: The labour court directed payment of two bonuses to every worker.
+issue: Whether workers are entitled to a profit bonus when audited accounts show a surplus.
+reason: The audited accounts were better evidence than an internal note. The law capped the entitlement by reference to profit and allowed only one bonus on these figures.
+order: One bonus was allowed to all eligible workers.
+lesson: Audited accounts are the starting point in any dispute over a profit bonus.
+statutes: Industrial and Commercial Employment (Standing Orders) Ordinance 1968 S.O.10C
+tags: profit bonus dispute; audited accounts evidence; unequal bonus to managers; union claim; eligible workers
+q1: What evidence proved profit? | The company's audited accounts.
+q2: Why was the award reduced? | The profit figures supported a single bonus.
+
+@900020 | Employment | Darvesh Kolani | Zelkot Transport Company | 2021-01-19 | Appeal allowed
+facts: A driver lost the use of a hand when a loading ramp collapsed. The company refused compensation, saying that he had not signed the safety register that morning.
+lower: The compensation authority rejected the claim for violation of safety rules.
+issue: Whether failure to sign a safety register bars compensation for a workplace injury.
+reason: The injury arose out of and in the course of employment. The missing signature had no causal link with the collapsed ramp and permanent disablement was certified.
+order: Compensation for permanent partial disablement was awarded.
+lesson: A breach of safety rules matters only where it caused the accident and the statute so provides.
+statutes: Workmen's Compensation Act 1923 s.3; Workmen's Compensation Act 1923 s.4
+tags: workplace injury compensation; permanent partial disablement; unsigned safety register; causal link to accident; loading ramp collapse
+q1: Why did the unsigned register not matter? | It did not cause the ramp to collapse.
+q2: What type of disablement was accepted? | Permanent partial disablement of one hand.
+
+@900021 | Criminal bail | Jovan Meshkari | The State | 2015-10-06 | Bail allowed
+facts: The accused was named by a co-accused in custody two weeks after a shop burglary. No stolen goods were recovered from him and he was not identified by the shopkeeper.
+lower: The sessions court refused bail because the offence was serious.
+issue: Whether bail may be refused on the sole statement of a co-accused.
+reason: A co-accused's statement is weak and needs independent support. Without recovery or identification the case called for further inquiry.
+order: Bail was granted against a surety.
+lesson: Absence of recovery and identification supports a plea that the case needs further inquiry.
+statutes: Code of Criminal Procedure 1898 s.497; Penal Code 1860 s.380
+tags: bail further inquiry; statement of co-accused; no recovery of stolen goods; shop burglary; identification absent
+q1: Why was the case one of further inquiry? | Only a co-accused's statement linked the petitioner to the burglary.
+q2: Which corroboration was missing? | Recovery of goods and identification by the shopkeeper.
+
+@900022 | Criminal bail | Firan Dostali | The State | 2016-06-14 | Pre-arrest bail confirmed
+facts: A land dispute led to cross complaints. The petitioner was accused of causing minor injuries in a report lodged four days later, after he had won an interim order in the civil suit.
+lower: The sessions court recalled interim protection without discussing the delay.
+issue: Whether delay and a civil dispute may show bad faith for the purpose of pre-arrest bail.
+reason: Pre-arrest bail protects against arrest for an ulterior purpose. The unexplained delay, timing of the report and minor injuries suggested humiliation as the motive.
+order: Ad-interim pre-arrest bail was confirmed.
+lesson: A petitioner should place the civil record and timeline before the court to show bad faith.
+statutes: Code of Criminal Procedure 1898 s.498; Penal Code 1860 s.337
+tags: anticipatory pre-arrest bail; mala fide complaint; delay in first report; civil land dispute background; minor injuries
+q1: Which facts suggested bad faith? | The delay, the pending civil suit and the timing after an interim order.
+q2: What form of bail was confirmed? | Pre-arrest bail.
+
+@900023 | Criminal bail | Arzam Vokri | The State | 2018-02-20 | Bail refused
+facts: The accused was arrested at the scene with a pistol. Two injured witnesses named him, and the ballistic report matched the recovered shells.
+lower: The sessions court refused bail.
+issue: Whether the accused showed reasonable grounds to doubt involvement in a firearm attack.
+reason: Prompt reporting, injured witnesses and a matching forensic report formed a consistent chain. Deeper appraisal of evidence was not permitted at the bail stage.
+order: Bail was refused with a direction to conclude the trial in six months.
+lesson: Bail arguments should address forensic and eyewitness material directly and avoid inviting a mini trial.
+statutes: Code of Criminal Procedure 1898 s.497; Penal Code 1860 s.324
+tags: bail refused firearm attack; injured eyewitnesses; ballistic report match; tentative assessment; expeditious trial direction
+q1: Which evidence weighed against bail? | Injured witnesses, arrest at the scene and the ballistic match.
+q2: What direction accompanied refusal? | That the trial conclude within six months.
+
+@900024 | Criminal bail | Lenar Shovani | The State | 2019-09-03 | Bail allowed
+facts: The accused had spent more than two years in custody on a fraud charge. The prosecution had examined one of thirty witnesses and most adjournments were at its request.
+lower: The trial court held that the delay was caused by general workload.
+issue: Whether prolonged custody without conclusion of trial entitles an accused to bail.
+reason: The delay was not attributable to the accused. Detention before conviction should not become punishment.
+order: Bail was granted on the ground of statutory delay.
+lesson: A chart of adjournments and the party responsible is essential in a delay-based bail plea.
+statutes: Code of Criminal Procedure 1898 s.497; Penal Code 1860 s.420
+tags: statutory delay bail; prolonged custody before trial; adjournments by prosecution; fraud charge; speedy trial
+q1: Who caused most adjournments? | The prosecution.
+q2: How many witnesses had been examined? | One of thirty.
+
+@900025 | Criminal bail | Samer Teldani | The State | 2020-08-25 | Sentence suspended
+facts: A convict serving a three year term for a dishonoured cheque had an appeal pending. He had deposited half of the amount and the appeal was unlikely to be heard within the term.
+lower: The appellate court declined to suspend the sentence.
+issue: Whether a short sentence should be suspended when the appeal cannot be heard in time.
+reason: An appeal loses its purpose if the sentence is served before it is heard. The deposit and lack of previous record favoured release.
+order: The sentence was suspended pending appeal on furnishing a bond.
+lesson: In short-sentence cases, show the hearing backlog and any payment made towards the loss.
+statutes: Code of Criminal Procedure 1898 s.426; Penal Code 1860 s.489-F
+tags: suspension of short sentence; dishonoured cheque conviction; pending appeal backlog; partial deposit; release on bond
+q1: Why was suspension justified? | The term might expire before the appeal was heard.
+q2: Which personal factors helped? | The deposit and the absence of a previous record.
+
+@900026 | Family | Mirel Ashvani | Tovak Ashvani | 2015-05-19 | Appeal allowed
+facts: A mother sought custody of two children aged four and six. The father objected only that she had taken a teaching job and left the children with their grandmother for part of the day.
+lower: The guardian court gave custody to the father.
+issue: Whether a mother's employment is a ground to refuse custody of young children.
+reason: Welfare of the child is the controlling test. Employment shows ability to provide and the grandmother's care was stable and unchallenged.
+order: Custody was given to the mother with weekend visits for the father.
+lesson: Custody evidence should focus on daily care, schooling and stability.
+statutes: Guardians and Wards Act 1890 s.17; Guardians and Wards Act 1890 s.25
+tags: child custody working mother; welfare of minor; grandmother support; visitation schedule; stability of care
+q1: Did employment disqualify the mother? | No. It showed ability to provide, and childcare was stable.
+q2: What access did the father receive? | Weekend visits.
+
+@900027 | Family | Nolin Parvesh | Garad Parvesh | 2016-10-25 | Appeal partly allowed
+facts: A father earning a manager's salary was ordered to pay a small monthly sum for a school-going daughter. The mother sought an increase and arrears for three years.
+lower: The family court fixed a nominal amount, accepting an unsigned income statement.
+issue: How maintenance of a minor should be fixed when the father's income is concealed.
+reason: The court may draw an adverse inference where a parent withholds salary records. Needs of the child and real means of the father govern the amount.
+order: Maintenance was increased with yearly enhancement and arrears were allowed for two years.
+lesson: A claimant should seek production of employer and bank records early in the case.
+statutes: Family Courts Act 1964 s.5; Family Courts Act 1964 s.17A
+tags: child maintenance increase; concealed salary; adverse inference income; yearly enhancement; maintenance arrears
+q1: How did the court deal with missing salary records? | It drew an adverse inference against the father.
+q2: What arrears were allowed? | Two years.
+
+@900028 | Family | Yasna Dorvil | Kamet Dorvil | 2017-12-12 | Appeal allowed
+facts: A wife sought dissolution of marriage because her husband had left the country and sent no support for three years. He replied only by a letter denying the claim.
+lower: The family court dismissed the suit because she had not proved his foreign income.
+issue: Whether proof of a husband's income is needed for dissolution on failure to maintain.
+reason: The ground is neglect or failure to provide maintenance for the statutory period. Income is not an element, and the testimony of failure was unrebutted.
+order: The marriage was dissolved.
+lesson: Consistent testimony of non-payment, supported by a relative, may suffice when it is not challenged.
+statutes: Dissolution of Muslim Marriages Act 1939 s.2; Family Courts Act 1964 s.10
+tags: dissolution of marriage; failure to maintain wife; absent husband abroad; unrebutted testimony; proof of income unnecessary
+q1: Which fact did not need proof? | The husband's foreign income.
+q2: For how long was support withheld? | Three years.
+
+@900029 | Family | Hadra Selvani | Brothers of Hadra Selvani | 2019-01-29 | Appeal allowed
+facts: A sister discovered that her brothers had recorded a gift of their late father's land in their own favour. The gift was entered nine days after the father suffered a stroke.
+lower: The appellate court dismissed her suit as late because the entry was old.
+issue: Whether a disputed gift that excludes a daughter from inheritance can stand on a revenue entry alone.
+reason: The beneficiary must prove declaration, acceptance and delivery of possession. An entry is not proof of title, and the brothers called no witness to the gift.
+order: The sister's inheritance share was restored.
+lesson: A party relying on an oral gift should prove each element through independent witnesses.
+statutes: Specific Relief Act 1877 s.42
+tags: daughter inheritance share; disputed oral gift; revenue entry not title; gift during illness; burden on beneficiary
+q1: What must a beneficiary of a gift prove? | Declaration, acceptance and delivery of possession.
+q2: Why was the revenue entry insufficient? | It does not itself establish title.
+
+@900030 | Family | Corva Jamshel | Dilan Jamshel | 2021-06-08 | Petition allowed
+facts: After dissolution, the wife claimed the dower and gold ornaments listed in the marriage deed. The husband alleged that she took the ornaments when she left, but gave no date or witness.
+lower: The family court allowed dower but refused the gold.
+issue: Who bears the burden over dower and gold ornaments recorded in a marriage deed.
+reason: The written record supported the wife. A husband who alleges that articles were returned or taken must prove that allegation.
+order: The value of the gold ornaments was decreed along with dower.
+lesson: A listed schedule of dowry articles and receipts carries decisive weight.
+statutes: Family Courts Act 1964 s.5
+tags: recovery of dower; gold ornaments claim; marriage deed record; burden of proving return; dowry schedule
+q1: Who had to prove that the ornaments were taken? | The husband, who made that allegation.
+q2: What supported the wife's claim? | The written list in the marriage deed.
+
+@900031 | Tenancy | Balin Torvesh | Ruvan Keshmali | 2016-01-12 | Appeal dismissed
+facts: A tenant stopped paying rent for seven months, saying that the landlord had refused it. He neither sent a money order nor deposited rent with the tribunal.
+lower: The rent tribunal ordered eviction for default.
+issue: Whether a claim that the landlord refused rent excuses non-payment.
+reason: A tenant facing refusal must use the lawful modes of tender. An oral claim of refusal without a deposit does not prevent default.
+order: The eviction order was maintained with sixty days to vacate.
+lesson: A tenant should send rent by traceable means and deposit it when refused.
+statutes: Punjab Rented Premises Act 2009 s.15
+tags: eviction for rent default; refusal of rent by landlord; deposit of rent; money order tender; time to vacate
+q1: What should the tenant have done after refusal? | Sent a money order or deposited the rent with the tribunal.
+q2: How long was given to vacate? | Sixty days.
+
+@900032 | Tenancy | Osmar Felkani | Pelvari Textiles | 2017-05-23 | Appeal allowed
+facts: A landlord sought a shop for his daughter's pharmacy. The tenant argued that the landlord owned another vacant shop, but that shop was in a lane closed to commercial use.
+lower: The tribunal rejected eviction because an alternative was available.
+issue: Whether a landlord's personal need fails because another unsuitable property is vacant.
+reason: The choice among premises belongs to the landlord if the need is honest. The alternative could not lawfully be used as a pharmacy.
+order: Eviction for personal need was ordered.
+lesson: Personal need should be supported by qualifications, plans and reasons why other property is unsuitable.
+statutes: Punjab Rented Premises Act 2009 s.15
+tags: eviction personal need; unsuitable alternative shop; pharmacy for daughter; landlord choice of premises; bona fide requirement
+q1: Why was the vacant shop irrelevant? | It could not lawfully be used for a pharmacy.
+q2: Whose choice of premises prevails? | The landlord's, where the need is honest.
+
+@900033 | Tenancy | Tarvand Book House | Trustees of the Old Bazaar | 2018-08-07 | Petition dismissed
+facts: The tenant let half of a bookshop to a mobile repair business under what it called a licence. The occupier held a key, a separate meter and a monthly receipt.
+lower: The tribunal found unauthorised subletting.
+issue: Whether a licence label prevents a finding of subletting.
+reason: Exclusive possession for rent shows a tenancy whatever name is used. The key, separate meter and receipts were decisive.
+order: The finding of subletting and the eviction order were maintained.
+lesson: Courts look to exclusive possession and payment, and not to the label on the document.
+statutes: Punjab Rented Premises Act 2009 s.15; Easements Act 1882 s.52
+tags: unauthorised subletting; licence or tenancy; exclusive possession; separate electricity meter; shop divided
+q1: Which facts showed subletting? | Exclusive key, separate meter and monthly rent receipts.
+q2: Did the licence label matter? | No. Substance prevailed over form.
+
+@900034 | Tenancy | Ganor Velsha | Intal Hostel Company | 2019-12-10 | Appeal partly allowed
+facts: A landlord doubled the rent after one year although the written lease provided a ten per cent yearly rise. He sought eviction for the unpaid difference.
+lower: The tribunal fixed the doubled rent as the market rate.
+issue: Whether a landlord may exceed the rent increase agreed in a lease.
+reason: Parties are bound by a lawful written term. Market rate matters only where the lease is silent or expired.
+order: Eviction was refused and rent was fixed with the agreed ten per cent increase.
+lesson: An express escalation clause prevails over evidence of market rent during the lease.
+statutes: Punjab Rented Premises Act 2009 s.7
+tags: rent increase clause; market rent evidence; written lease binding; eviction refused; yearly escalation
+q1: Which increase applied? | The agreed ten per cent yearly rise.
+q2: When would market rate matter? | If the lease were silent or had expired.
+
+@900035 | Tenancy | Mavri Daneth | Zelkot Municipal Market | 2021-09-21 | Petition allowed
+facts: The municipality sealed a stall without notice, alleging that the lease had expired. The stallholder had paid and the municipality had accepted rent for the following year.
+lower: The administrator refused to reopen the stall.
+issue: Whether a public landlord may evict without notice after accepting rent for a new term.
+reason: Acceptance of rent pointed to a continuing tenancy. A public body must give notice and follow the lawful eviction process.
+order: The stall was ordered to be reopened, subject to lawful proceedings.
+lesson: Receipts for rent after expiry are strong evidence of a continuing tenancy.
+statutes: Transfer of Property Act 1882 s.116; Constitution 1973 art.10A
+tags: sealing stall without notice; holding over tenancy; rent accepted after expiry; municipal landlord; due process eviction
+q1: What showed that the tenancy continued? | Acceptance of rent for the next year.
+q2: Could the municipality still evict? | Yes, but only through lawful proceedings.
+
+@900036 | Company | Ostra Venlaq | Venlaq Family Foods | 2018-01-09 | Petition allowed
+facts: Two directors issued new shares to themselves at face value and cut a sister's holding from thirty to nine per cent. No offer was sent to her.
+lower: The petition was brought directly before the company bench.
+issue: Whether a share issue that bypasses existing members amounts to oppression of a minority shareholder.
+reason: Pre-emptive rights protect the balance of control. The company had no need for funds and the allotment served only to dilute the petitioner.
+order: The allotment was cancelled and the share register corrected.
+lesson: Proof of absence of funding need strengthens a claim that a share issue was oppressive.
+statutes: Companies Act 2017 s.83; Companies Act 2017 s.286
+tags: minority shareholder oppression; share dilution; pre-emptive rights; family company dispute; register rectification
+q1: Why was the allotment oppressive? | It bypassed an existing member, had no funding purpose and diluted control.
+q2: What relief was granted? | Cancellation of the allotment and correction of the register.
+
+@900037 | Company | Creditor Bank of Norvabad | Hesk Builders | 2018-06-19 | Winding up ordered
+facts: The company admitted a loan default in its accounts and failed to pay within the period of a statutory notice. It claimed that new projects would revive it, but held no signed contract.
+lower: The petition was brought directly before the company bench.
+issue: Whether a company unable to pay an admitted debt should be wound up despite hopes of revival.
+reason: The debt was undisputed and the notice remained unmet. Unsupported hopes of future work did not show commercial solvency.
+order: Winding up was ordered and a liquidator appointed.
+lesson: A company opposing winding up should show secured funds or binding contracts.
+statutes: Companies Act 2017 s.301; Companies Act 2017 s.302
+tags: winding up inability to pay; admitted loan default; statutory notice unmet; revival plan unsupported; liquidator appointed
+q1: What made the debt undisputed? | The company's own accounts admitted it.
+q2: Why was the revival plan rejected? | There was no funding or signed contract behind it.
+
+@900038 | Company | Former Directors of Ildan Paper Mills | Kelvar Investments | 2019-04-16 | Appeal dismissed
+facts: Directors sold a company warehouse to a firm owned by their spouses at half its value. They did not disclose the interest at the board meeting.
+lower: The trial court ordered the directors to account, rejecting a plea of business judgment.
+issue: Whether directors who conceal a personal interest are protected by business judgment.
+reason: A director must disclose an interest and avoid conflict. Deference to commercial decisions ends where loyalty is breached.
+order: The order that the directors account for the loss was maintained.
+lesson: Board minutes and valuation reports are key evidence in a claim for breach of directors' duties.
+statutes: Companies Act 2017 s.204; Companies Act 2017 s.205
+tags: director conflict of interest; undisclosed related party sale; undervalued warehouse; breach of fiduciary duty; account for loss
+q1: Why was business judgment no defence? | The directors concealed a personal interest and breached loyalty.
+q2: What relief followed? | An order to account for the company's loss.
+
+@900039 | Company | Padra Nolvish | Registrar of Companies, Zelkot | 2020-07-14 | Appeal allowed
+facts: A small company was struck off for not filing returns. It had active bank accounts and employees, and notice had been sent to an address changed two years earlier on the register.
+lower: The Registrar refused restoration as the statutory notices had been issued.
+issue: Whether a company struck off after notice to an outdated address should be restored.
+reason: The register itself showed the new address, so notice was defective. The company was carrying on business and restoration prejudiced nobody.
+order: The name was restored on filing overdue returns and fees.
+lesson: Proof of active business and a correctly filed change of address support restoration.
+statutes: Companies Act 2017 s.425
+tags: restoration of struck off company; notice to old address; active business proof; overdue annual returns; registrar error
+q1: What made the notice defective? | It went to an address that the register showed as changed.
+q2: On what terms was the name restored? | Filing overdue returns and paying fees.
+
+@900040 | Company | Sorvan Digital Labs | Nexal Trade Holdings | 2022-03-15 | Application dismissed
+facts: Two companies sought approval of a merger. Unsecured creditors objected that the scheme moved all cash to the holding company and left their claims with an empty subsidiary.
+lower: The application was brought directly before the company bench.
+issue: Whether a merger scheme may be approved when it strips assets away from creditors.
+reason: Approval requires more than votes. The bench must see that the scheme is fair and that no class is unfairly harmed.
+order: Approval of the merger was refused, with liberty to file a revised scheme.
+lesson: A scheme should provide security or an undertaking for unsecured creditors.
+statutes: Companies Act 2017 s.279; Companies Act 2017 s.282
+tags: merger scheme refusal; unsecured creditors harmed; asset stripping; fairness of arrangement; revised scheme liberty
+q1: Why was the merger refused? | It left creditors with claims against an empty company.
+q2: What could the companies do next? | File a revised scheme with protection for creditors.

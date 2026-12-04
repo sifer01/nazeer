@@ -1,0 +1,48 @@
+1 | the government paid me farmland rates that ignore my fruit trees
+2 | authority skipped our chance to object by calling it urgent
+3 | they took part of my field, can I be paid because the leftover piece is worth less
+4 | deadline to challenge an award when the letter was sent to someone who had died
+5 | who pays for moving our stock after the rail project took the building
+6 | fined for submitting tax papers late after our office burned down
+7 | I left the partnership years ago and now they want its taxes from me
+8 | sold my shares long ago, can they freeze my bank account for what the company owes
+9 | money in my account that I say a relative lent me
+10 | vendor got blacklisted after we bought from them and our tax credit was denied
+11 | refrigeration broke and the produce spoiled
+12 | penalty per day for finishing a building late, no actual loss shown
+13 | can I return the car when I knew its real age and kept driving it
+14 | seller's children won't transfer the home because it is worth more now
+15 | harbour shutdown, is the shipping deal over
+16 | fired for corruption but never allowed to question the accusers
+17 | employer kept renewing three month contracts to avoid making me permanent
+18 | I quit and took my settlement, now I say they made me do it
+19 | company says it lost money so staff get no yearly reward
+20 | hurt at work and lost use of my hand
+21 | only evidence is what another arrested person said
+22 | afraid of arrest over a complaint filed because of a property quarrel
+23 | caught at the scene with a gun and victims recognised him
+24 | years in jail and the trial has barely started
+25 | serving a short term for a bounced cheque while waiting for the appeal
+26 | mum has a job, can she still keep the kids
+27 | dad hides what he earns so support for his daughter is tiny
+28 | husband went overseas and sends nothing, I want the marriage ended
+29 | brothers say father gave them all the land and left me nothing
+30 | getting back my jewellery after divorce
+31 | landlord would not take the rent so I stopped paying
+32 | owner wants the shop back for his own child's business
+33 | renter let someone else run a business in half the store
+34 | landlord raised rent far beyond what we agreed
+35 | council locked my stall although they took next year's payment
+36 | relatives issued themselves stock to shrink my stake
+37 | firm cannot repay the bank but says new work will save it
+38 | board members secretly sold property cheaply to their own families
+39 | business removed from the register because letters went to the wrong place
+40 | merger would leave suppliers owed money by an empty shell
+1,3,5 | how much compensation is due when land is taken for a public project
+7,8 | individuals chased for tax owed by a business
+16,18 | was the end of employment fair
+21,22,24 | when will a court release an accused before trial
+26,27 | disputes about raising children after separation
+31,33 | tenant breaches that justify eviction
+36,38 | misuse of control by directors
+11,12,15 | remedies for breach of a commercial contract

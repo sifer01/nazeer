@@ -1,0 +1,70 @@
+{{- if .Values.postgres.enabled }}
+{{- $name := include "nazeer.name" . }}
+{{- $password := required "set postgres.password" .Values.postgres.password }}
+apiVersion: v1
+kind: Secret
+metadata:
+  name: {{ $name }}-database
+  labels: {{- include "nazeer.labels" . | nindent 4 }}
+stringData:
+  password: {{ $password | quote }}
+  url: postgresql://nazeer:{{ $password }}@{{ $name }}-db:5432/nazeer
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ $name }}-db
+  labels: {{- include "nazeer.labels" . | nindent 4 }}
+spec:
+  selector: {app: {{ $name }}-db}
+  ports: [{port: 5432}]
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: {{ $name }}-db
+  labels: {{- include "nazeer.labels" . | nindent 4 }}
+spec:
+  serviceName: {{ $name }}-db
+  replicas: 1
+  selector:
+    matchLabels: {app: {{ $name }}-db}
+  template:
+    metadata:
+      labels: {app: {{ $name }}-db}
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 999, runAsGroup: 999, fsGroup: 999, seccompProfile: {type: RuntimeDefault}}
+      containers:
+        - name: postgres
+          image: {{ .Values.postgres.image }}
+          ports: [{containerPort: 5432}]
+          env:
+            - {name: POSTGRES_USER, value: nazeer}
+            - {name: POSTGRES_DB, value: nazeer}
+            - {name: PGDATA, value: /var/lib/postgresql/data/pgdata}
+            - name: POSTGRES_PASSWORD
+              valueFrom: {secretKeyRef: {name: {{ $name }}-database, key: password}}
+          securityContext: {allowPrivilegeEscalation: false, capabilities: {drop: [ALL]}}
+          readinessProbe: {exec: {command: [pg_isready, -U, nazeer]}, periodSeconds: 5}
+          volumeMounts:
+            - {name: data, mountPath: /var/lib/postgresql/data}
+  volumeClaimTemplates:
+    - metadata: {name: data}
+      spec:
+        accessModes: [ReadWriteOnce]
+        resources: {requests: {storage: {{ .Values.postgres.storage }}}}
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: {{ $name }}-db
+spec:
+  podSelector:
+    matchLabels: {app: {{ $name }}-db}
+  ingress:
+    - from:
+        - podSelector: {matchLabels: {app: {{ $name }}}}
+        - podSelector: {matchLabels: {job: {{ $name }}-seed}}
+      ports: [{port: 5432}]
+{{- end }}
